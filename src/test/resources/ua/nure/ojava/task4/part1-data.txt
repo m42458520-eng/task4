@@ -1,0 +1,72 @@
+#1
+Is there anybody 
+going to listen to my story
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+asdf
+Latn
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+asdf: Incorrect input
+Latn: Is there anybody going to listen to my story
+
+====================================
+
+#2
+Is there anybody going to listen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+asdf
+Latn
+stop
+Latn
+asdf
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+asdf: Incorrect input
+Latn: Is there anybody going to listen
+
+====================================
+
+#3
+Is there listen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+asdf
+Latn
+Stop
+Latn
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+asdf: Incorrect input
+Latn: Is there listen
+
+====================================
+
+#4
+Incorrect input
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+a
+Latn
+b
+stop
+a
+Latn
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+a: Incorrect input
+Latn: Incorrect input
+b: Incorrect input
+
+====================================
+
+#5
+Сонце гріє лице,
+  Радує це!
+Ooh, baby, I love you
+  What more 
+can I say
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+latn
+Latn
+cyrl
+Cyrl
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+latn: Incorrect input
+Latn: Ooh baby I love you What more can I say
+cyrl: Incorrect input
+Cyrl: Сонце гріє лице Радує це
+====================================
